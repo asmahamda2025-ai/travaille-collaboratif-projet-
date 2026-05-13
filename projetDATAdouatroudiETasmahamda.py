@@ -108,7 +108,7 @@ st.write("après nettoyage de la dataframe :")
 st.write(df)
 
 
-st.title("Analyse de la Data")
+
 
 # Mise en page sous forme de 2 tableau tab1 concerne Démographie (Distribution d'âge et pays) et tab2 concerne troubles mentaux sur le travail
 tab1, tab2= st.tabs(["Démographie","Travail"])
