@@ -38,8 +38,7 @@ else:#2eme option : importation d'une autre data
 pd.set_option('display.max_columns', None)
 
 
-st.title("Mental Health in Tech Dashboard")
-st.header("Analyse des employés dans la tech")
+
 st.markdown("Dashboard interactif réalisé par Doua et Asma")
 
 st.subheader("Aperçu du dataset")
@@ -216,7 +215,7 @@ st.subheader("Facilité à prendre un congé santé mentale")
 ordre_leave = ["Very easy","Somewhat easy","Don't know", "Somewhat difficult","Very difficult"]
 counts = df["leave"].value_counts().reindex(ordre_leave)
 fig, ax = plt.subplots()
-colors = ["#1D9E75","#378ADD","#796E1C","#724A0F","#3A1306"]
+colors = ["#959E1D","#DDA337","#79511C","#928B81","#063A1D"]
 ax.barh(counts.index, counts.values, color=colors)
 ax.set_title("Facilité à prendre un congé santé mentale")
 ax.set_xlabel("Nombre de répondants")
@@ -255,7 +254,5 @@ col4.metric(" Accès aux soins",str(round((df['benefits'] == 'Yes').sum() / len(
 
 
 
-#bouton telechargement de la data version clean
-csv = df.to_csv(index=False).encode("utf-8")
-st.download_button("Télécharger les données nettoyées", csv, "clean_data.csv") 
+
 
